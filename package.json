@@ -172,5 +172,8 @@
     "slugify": "^1.6.0",
     "styled-components": "5.3.6",
     "tslib": "^2.3.0"
+  },
+  "overrides": {
+    "handlebars": "4.7.10"
   }
 }
