@@ -172,5 +172,10 @@
     "slugify": "^1.6.0",
     "styled-components": "5.3.6",
     "tslib": "^2.3.0"
+  },
+  "overrides": {
+    "semver@^5.0.0": "5.7.2",
+    "semver@^6.0.0": "6.3.1",
+    "semver@^7.0.0": "7.5.3"
   }
 }
